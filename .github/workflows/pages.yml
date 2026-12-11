@@ -21,8 +21,8 @@ jobs:
     name: Deploy docs
     if: github.ref == 'refs/heads/main'
     runs-on:
-      group: sajd-linux-pages
-      labels: [self-hosted, Linux, X64, sajd-linux-pages]
+      group: sajd-pages-isolated
+      labels: [self-hosted, sajd-pages-isolated]
     timeout-minutes: 10
     permissions:
       contents: read

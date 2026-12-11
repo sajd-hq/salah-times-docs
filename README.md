@@ -7,7 +7,7 @@ The implementation source is private. This repository intentionally contains no 
 
 ## Pages deployment runner
 
-Deployments from `main` use the isolated Linux/x64 `sajd-linux-pages` self-hosted
+Deployments from `main` use the isolated `sajd-pages-isolated` self-hosted
 runner group. This is a public repository: enable public access only on that
 group, select only this repository, and restrict workflow access to
 `sajd-hq/salah-times-docs/.github/workflows/pages.yml@refs/heads/main`.
