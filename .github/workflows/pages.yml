@@ -8,8 +8,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -21,7 +19,15 @@ env:
 jobs:
   deploy:
     name: Deploy docs
-    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    runs-on:
+      group: sajd-linux-pages
+      labels: [self-hosted, Linux, X64, sajd-linux-pages]
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -29,6 +35,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
