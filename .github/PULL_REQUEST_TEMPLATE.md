@@ -13,7 +13,7 @@
 
 ## Data-flow and privacy impact
 
-Policy: [DATA-PRIVACY.md](https://github.com/sajd-hq/sajd-docs/blob/main/DATA-PRIVACY.md). Diagnostics must not collect or persist identifiers, prayer data, location, raw logs, credentials or free-text personal data. No automatic telemetry in Prototype 1.
+Policy: [DATA-PRIVACY.md](https://github.com/sajd-hq/sajd-docs/blob/main/DATA-PRIVACY.md) (access restricted to authorized contributors). Diagnostics must not collect or persist identifiers, prayer data, location, raw logs, credentials or free-text personal data. No automatic telemetry in Prototype 1. Public documentation: never include real user or tester data, internal logs, credentials or private artifacts.
 
 - [ ] This PR does **not** change data collection, telemetry, diagnostics, schemas, transport, storage, retention, logging or crash tooling.
 - [ ] This PR **does** change one of those. Complete the rest of this section.
@@ -43,3 +43,13 @@ If it does:
 ## Additional context
 
 <!-- Screenshots, hardware notes, known limitations, follow-up work, or anything useful to the reviewer. Delete if not applicable. -->
+
+## Manual privacy review (public repository)
+
+No automated privacy check runs on this repository: GitHub does not let a public repository call the private reusable check, and the check is not duplicated here. The product owner reviews manually.
+
+Reviewer confirms, before approving:
+
+- [ ] No real user or tester data, identifiers, credentials, internal logs or private artifacts in the diff, history of the PR, screenshots or description.
+- [ ] Guidance still contains the canonical statement and link, unchanged in meaning.
+- [ ] Product-owner (`@smh786`) approval is recorded on this PR.
