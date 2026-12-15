@@ -1,0 +1,24 @@
+name: Privacy guidance
+
+# Documentation and literal CODEOWNERS entries only. This does not enforce runtime privacy.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  privacy-guidance:
+    # Pinned to the reviewed merge commit of sajd-hq/shared-workflows#4.
+    uses: sajd-hq/shared-workflows/.github/workflows/privacy-guidance.yml@cc160ef0c8c282aaa919386ab62d134935167b8d
+    permissions:
+      contents: read
+    with:
+      owned_paths: |
+        /AGENTS.md
+        /.github/
+        /index.html
+        /README.md
